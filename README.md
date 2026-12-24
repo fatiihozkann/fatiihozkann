@@ -20,21 +20,22 @@ I develop and evaluate measurement models for education and behavioral science. 
 
 ## Featured work
 
-### Established
+### Software & replication archives
 
 | Work | Summary | Links |
 |---|---|---|
-| **Bayesian Statistics** | Applied Bayesian modeling in R: priors, regularization, MCMC diagnostics, and posterior summaries. | [Code](https://github.com/fatiihozkann/Bayesian-Statistics) |
-| **Partial Measurement Invariance** | Configural, metric, and scalar invariance testing, with tools for identifying and interpreting non-invariant parameters. | [Code](https://github.com/fatiihozkann/Partial-Measurement-Invariance) |
-| **PIRLS 2021 — Türkiye** | Home and parental predictors of reading achievement, including the Bayesian LASSO analysis associated with the 2026 PARE paper. | [Code](https://github.com/fatiihozkann/PIRLLS) |
+| **biasawareLID** | R package and replication archive for group-aware screening of local item dependence in factor-model residual networks (Ozkan & Morgan, 2026). | [Code](https://github.com/fatiihozkann/bias-awareLID) |
+| **acq-mgcfa-simulation** | Replication archive on acquiescence, measurement decisions, and random-intercept multigroup CFA. | [Code](https://github.com/fatiihozkann/acq-mgcfa-simulation) |
+| **BLNM** | Inclusion Bayes factors for conditional independence in Bayesian latent network modeling. | [Code](https://github.com/fatiihozkann/blnm) · [OSF](https://osf.io/p7r2m) |
+| **masemviz** | Python tools for publication figures and coding audits of meta-analytic correlation matrices (MASEM). | [Code](https://github.com/fatiihozkann/masemviz) |
+| **PIRLS 2021 — Türkiye** | Bayesian LASSO and multilevel modeling of home and parental predictors of reading achievement (*PARE*, 2026). | [Code](https://github.com/fatiihozkann/PIRLLS) |
 
 ### In progress
 
 | Work | Summary |
 |---|---|
 | **Dissertation publications** | Papers drawn from _Bias-Aware Network Psychometrics_, extending the framework to applied assessment data. |
-| **Dissertation simulation workflow** | A documented, installable R workflow for the dissertation simulation code. |
-| **Teaching notes** | Applied notes on SEM and IRT, including model specification, fit, and interpretation. |
+| **Teaching notes** | Applied notes on SEM, partial measurement invariance, and IRT, including model specification, fit, and interpretation. |
 
 ---
 
