@@ -24,7 +24,7 @@ I develop and evaluate measurement models for education and behavioral science. 
 
 | Work | Summary | Links |
 |---|---|---|
-| **biasawareLID** | R package and replication archive for group-aware screening of local item dependence in factor-model residual networks (Ozkan & Morgan, 2026). | [Code](https://github.com/fatiihozkann/bias-awareLID) · [Docs](https://fatiihozkann.github.io/bias-awareLID/) · [v0.4.2](https://github.com/fatiihozkann/bias-awareLID/releases/tag/v0.4.2) |
+| **biasawareLID** | R package and replication archive for group-aware screening of local item dependence in factor-model residual networks (Ozkan, 2026). | [Code](https://github.com/fatiihozkann/bias-awareLID) · [Docs](https://fatiihozkann.github.io/bias-awareLID/) · [v0.4.2](https://github.com/fatiihozkann/bias-awareLID/releases/tag/v0.4.2) |
 | **acq-mgcfa-simulation** | Replication archive on acquiescence, measurement decisions, and random-intercept multigroup CFA. | [Code](https://github.com/fatiihozkann/acq-mgcfa-simulation) · [DOI](https://doi.org/10.5281/zenodo.25548821) |
 | **BLNM** | Inclusion Bayes factors for conditional independence in Bayesian latent network modeling. | [Code](https://github.com/fatiihozkann/blnm) · [Preprint](https://doi.org/10.31234/osf.io/b5uyp_v1) · [OSF](https://osf.io/p7r2m) |
 | **masemviz** | Python tools for publication figures and coding audits of meta-analytic correlation matrices (MASEM). | [Code](https://github.com/fatiihozkann/masemviz) · [DOI](https://doi.org/10.5281/zenodo.25143174) |
